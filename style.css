@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #111;
+  background-image: url('https://static.vecteezy.com/ti/fotos-gratis/p2/3414241-vista-de-cima-da-pizza-queijo-presunto-bacon-pepperoni-isolado-fundo-preto-gratis-foto.jpg');
+  background-size: cover;
+  background-position: left center;
+  background-repeat: no-repeat;
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 28px;
+  color: #1a1a1a;
+  margin-bottom: 4px;
+}
+
+h2 {
+  font-size: 20px;
+  color: #0ae879;
+  margin-bottom: 20px;
+}
+
+form {
+  background-color: #ffffff;
+  padding: 36px 32px;
+  border-radius: 10px;
+  width: 340px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  color: #1a1a1a;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+select {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  font-size: 14px;
+  color: #333;
+  background-color: #fff;
+  margin-bottom: 18px;
+  outline: none;
+}
+
+input[type="text"]:focus,
+select:focus {
+  border-color: #0fa123;
+}
+
+select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23555' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 32px;
+  cursor: pointer;
+}
+
+.grupo-radio,
+.grupo-checkbox {
+  margin-bottom: 18px;
+}
+
+.grupo-radio label,
+.grupo-checkbox label {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.opcao-radio,
+.opcao-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #08833f;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #0ca382;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+input[type="submit"]:hover {
+  background-color: #1e9288;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.resumo {
+  background: linear-gradient(160deg, #c16ff7, #e84bb4);
+  padding: 32px 28px;
+  border-radius: 10px;
+  width: 320px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100%;
+}
+
+.resumo-topo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.resumo h3 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+.resumo p {
+  font-size: 16px;
+  color: #1a1a1a;
+  line-height: 1.5;
+}
+
+.resumo .total {
+  padding-top: 16px;
+  border-top: 1.5px solid rgba(0, 0, 0, 0.2);
+  font-size: 15px;
+  margin-top: 24px;
+}
